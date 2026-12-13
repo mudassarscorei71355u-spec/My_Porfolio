@@ -96,6 +96,12 @@ section {
   animation: fadeInUp 0.7s ease both;
 }
 
+@media (max-width: 480px) {
+  .brand-loader-logo {
+    width: 100px;
+  }
+}
+
 @keyframes fadeInUp {
   from {
     opacity: 0;
