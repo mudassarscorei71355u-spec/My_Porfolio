@@ -293,8 +293,50 @@
   }
 
   .contact-item {
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 34px minmax(0, 1fr) 28px;
+    align-items: center;
+    gap: 12px;
     font-size: 0.85rem;
+  }
+
+  .contact-item > i {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .contact-item > span {
+    grid-column: 2;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-item > a:not(.whatsapp-btn) {
+    grid-column: 2 / -1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-item .copy-icon {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: center;
+  }
+
+  .contact-item .copy-icon i,
+  .contact-item .whatsapp-btn i {
+    width: auto;
+    height: auto;
+    background: none;
+    border-radius: 0;
+    color: inherit;
+  }
+
+  .contact-item > .whatsapp-btn {
+    grid-column: 2 / -1;
+    grid-row: 2;
+    justify-self: start;
+    color: #fff;
   }
 
   .results-stats-grid {
